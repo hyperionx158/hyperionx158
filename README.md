@@ -32,7 +32,7 @@
     src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=omni&locale=en&hide_border=false"
     height="165"
     alt="stats graph"
-  />
+  />&nbsp;
   <img
     src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=omni&hide_border=false"
     height="165"
@@ -45,7 +45,7 @@
     src="https://streak-stats.demolab.com?user=hyperionx158&theme=omni&hide_border=false&locale=en"
     height="165"
     alt="streak stats"
-  />
+  />&nbsp;
   <a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
     <img
       src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=2"
@@ -73,7 +73,7 @@
 />
 
 > People who visit my profile :3  
-> Fumo!ᗜˬᗜ
+> Fumo! ᗜˬᗜ
 
 <br/>
 
