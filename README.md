@@ -11,7 +11,7 @@
   height="160"
 />
 
-<h2 align="left">🩸 About me</h2>
+<h2 align="left">❤️ About me</h2>
 
 - **Name:** Hyperion
 - **Currently working on:** a new gamesite and other side projects
@@ -66,7 +66,7 @@
 <h2 align="left">👀 Fumo Counter</h2>
 
 <blockquote align="left">
-  <p>People who visit my profile :3<br/>Fumo!</p>
+  <p>People who visit my profile<br/>Fumo! ᗜˬᗜ</p>
 </blockquote>
 
 <img
