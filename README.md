@@ -45,15 +45,27 @@
     src="https://streak-stats.demolab.com?user=hyperionx158&theme=omni&hide_border=false&locale=en"
     height="165"
     alt="streak stats"
-  />&nbsp;
-  <a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
-    <img
-      src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=2"
-      alt="Spotify recently played"
-      height="165"
-    />
-  </a>
+  />
 </div>
+
+<h2 align="left">🎵 Recently Played</h2>
+
+<img
+  src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/main/assets/touhou-reimu-3014347969.gif"
+  alt="Reimu Touhou"
+  align="right"
+  height="165"
+/>
+
+<a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
+  <img
+    src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=3"
+    alt="Spotify recently played"
+    height="165"
+  />
+</a>
+
+<br clear="right"/>
 
 <h2 align="left">🐍 Contribution Snake</h2>
 
