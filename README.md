@@ -2,87 +2,69 @@
 
   <!-- Banner -->
   <img
-    src="https://capsule-render.vercel.app/api?type=wave&height=120&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=scaleIn&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight"
+    src="https://capsule-render.vercel.app/api?type=wave&height=110&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=scaleIn&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight"
     alt="header banner"
     width="100%"
   />
 
-  <!-- Intro row: Scarlet GIF + welcome text side-by-side -->
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img
-          src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/main/assets/scarlet-touhou-1075380268.gif"
-          alt="Scarlet Touhou"
-          height="120"
-        />
-      </td>
-      <td align="left" valign="middle">
-        <h2>Hello, I am Hyperion 👋</h2>
-        <p>Main account for projects :3</p>
-        <p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="25" alt="javascript" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="25" alt="html5" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="25" alt="css3" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25" alt="python" />
-        </p>
-      </td>
-    </tr>
-  </table>
+  <!-- Intro Card: Touhou GIF + Bio + Techs -->
+  <div>
+    <img
+      src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/main/assets/scarlet-touhou-1075380268.gif"
+      alt="Scarlet Touhou"
+      height="110"
+      align="middle"
+    />
+    &nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="28" alt="javascript" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="28" alt="html5" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="28" alt="css3" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="28" alt="python" />
+    &nbsp;&nbsp;
+    <a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
+      <img
+        src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=3"
+        alt="Spotify recently played"
+        height="110"
+        align="middle"
+      />
+    </a>
+  </div>
 
-  <!-- Stats + Languages (paired, equal height) -->
+  <!-- Row 2: Stats + Languages -->
   <div>
     <img
       src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=omni&locale=en&hide_border=false"
-      height="160"
+      height="165"
       alt="stats graph"
     />
     <img
       src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=omni&hide_border=false"
-      height="160"
+      height="165"
       alt="languages graph"
     />
   </div>
 
-  <!-- Streak stats (full-width, centered) -->
+  <!-- Row 3: Streak + Touhou Counter paired -->
   <div>
     <img
       src="https://streak-stats.demolab.com?user=hyperionx158&theme=omni&hide_border=false&locale=en"
+      height="165"
       alt="streak stats"
-      height="160"
     />
-  </div>
-
-  <!-- Activity graph (full-width) -->
-  <div>
+    &nbsp;&nbsp;
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=hyperionx158&theme=omni&hide_border=false&area=true"
-      alt="activity graph"
-      width="100%"
+      src="https://count.getloli.com/@:hyperionx158?theme=booru-touhoulat&padding=6&offset=2&scale=0.7&align=bottom&pixelated=1&darkmode=auto"
+      alt="profile views"
+      align="middle"
     />
   </div>
 
-  <!-- Snake -->
+  <!-- Snake (stretched full width so it has no side gaps) -->
   <img
     src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/snake-output/snake.svg"
     alt="Snake animation"
     width="100%"
   />
-
-  <!-- Spotify + Visitor counter (paired) -->
-  <div>
-    <a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
-      <img
-        src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=3"
-        alt="Spotify recently played"
-        width="420"
-      />
-    </a>
-    <img
-      src="https://count.getloli.com/@:hyperionx158?theme=booru-touhoulat&padding=6&offset=2&scale=0.7&align=bottom&pixelated=1&darkmode=auto"
-      alt="profile views"
-      align="top"
-    />
-  </div>
 
 </div>
