@@ -90,7 +90,7 @@
 <br/>
 
 <img
-  src="https://count.getloli.com/@:hyperionx158?theme=booru-touhoulat&padding=6&offset=2&scale=0.7&align=bottom&pixelated=1&darkmode=auto"
+  src="https://count.getloli.com/@:hyperionx158?theme=booru-touhoulat&padding=6&offset=2&scale=0.9&align=bottom&pixelated=1&darkmode=auto"
   alt="profile views"
 />
 
