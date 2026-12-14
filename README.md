@@ -1,60 +1,61 @@
 <h1 align="left">Hi! 👋 I'm Hyperion</h1>
 
 <p align="left">
-  <i>Main account for projects &amp; random other crap :3 </i>
+  <i>Main account for projects &amp; random other crap :3</i>
 </p>
 
 <img
   src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/main/assets/scarlet-touhou-1075380268.gif"
   alt="Scarlet Touhou"
   align="right"
-  height="180"
+  height="160"
 />
 
-## 🩸 About me
+<h2 align="left">🩸 About me</h2>
 
 - **Name:** Hyperion
 - **Currently working on:** a new gamesite and other side projects
 - **Hobbies:** coding, gaming, anime, music, and Touhou stuff
 - **Languages & tools:**
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="22" alt="javascript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="22" alt="html5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="22" alt="css3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="22" alt="python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="24" alt="javascript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="24" alt="html5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="24" alt="css3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="24" alt="python" />
 
 <br clear="right"/>
 
-## 📊 GitHub Stats
+<h2 align="left">📊 GitHub Stats</h2>
 
-<img
-  src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=omni&locale=en&hide_border=false"
-  height="160"
-  alt="stats graph"
-/>
-<img
-  src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=omni&hide_border=false"
-  height="160"
-  alt="languages graph"
-/>
-
-<img
-  src="https://streak-stats.demolab.com?user=hyperionx158&theme=omni&hide_border=false&locale=en"
-  height="160"
-  alt="streak stats"
-/>
-
-## 🎵 Recently Played
-
-<a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
+<div align="left">
   <img
-    src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=3"
-    alt="Spotify recently played"
+    src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=omni&locale=en&hide_border=false"
     height="165"
+    alt="stats graph"
   />
-</a>
+  <img
+    src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=omni&hide_border=false"
+    height="165"
+    alt="languages graph"
+  />
+</div>
 
-## 🐍 Contribution Snake
+<div align="left">
+  <img
+    src="https://streak-stats.demolab.com?user=hyperionx158&theme=omni&hide_border=false&locale=en"
+    height="165"
+    alt="streak stats"
+  />
+  <a href="https://open.spotify.com/user/31lmt4bqfd3rmjscho6xjxriz2om">
+    <img
+      src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31lmt4bqfd3rmjscho6xjxriz2om&count=2"
+      alt="Spotify recently played"
+      height="165"
+    />
+  </a>
+</div>
+
+<h2 align="left">🐍 Contribution Snake</h2>
 
 <img
   src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/snake-output/snake.svg"
@@ -62,12 +63,11 @@
   width="100%"
 />
 
-## 👀 Fumo Counter
+<h2 align="left">👀 Fumo Counter</h2>
 
-> People who visit my profile :3  
-> Fumo! ᗜˬᗜ
-
-<br/>
+<blockquote align="left">
+  <p>People who visit my profile :3<br/>Fumo!</p>
+</blockquote>
 
 <img
   src="https://count.getloli.com/@:hyperionx158?theme=booru-touhoulat&padding=6&offset=2&scale=0.7&align=bottom&pixelated=1&darkmode=auto"
