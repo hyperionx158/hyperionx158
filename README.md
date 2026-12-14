@@ -4,14 +4,14 @@
   <i>Main account for projects &amp; random other crap :3</i>
 </p>
 
+<h2 align="left">❤️ About me</h2>
+
 <img
   src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/main/assets/scarlet-touhou-1075380268.gif"
   alt="Scarlet Touhou"
   align="right"
-  height="160"
+  height="145"
 />
-
-<h2 align="left">❤️ About me</h2>
 
 - **Name:** Hyperion
 - **Currently working on:** a new gamesite and other side projects
@@ -65,11 +65,21 @@
 
 <h2 align="left">👀 Fumo Counter</h2>
 
-<blockquote align="left">
-  <p>People who visit my profile<br/>Fumo! ᗜˬᗜ</p>
-</blockquote>
+<img
+  src="https://raw.githubusercontent.com/hyperionx158/hyperionx158/main/assets/scarlet-touhou-85792987.gif"
+  alt="Scarlet Touhou 2"
+  align="right"
+  height="110"
+/>
+
+> People who visit my profile :3  
+> Fumo!ᗜˬᗜ
+
+<br/>
 
 <img
   src="https://count.getloli.com/@:hyperionx158?theme=booru-touhoulat&padding=6&offset=2&scale=0.7&align=bottom&pixelated=1&darkmode=auto"
   alt="profile views"
 />
+
+<br clear="right"/>
